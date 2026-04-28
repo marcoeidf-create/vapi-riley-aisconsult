@@ -1,0 +1,1370 @@
+{
+  "201": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "202": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "203": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "205": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "207": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "208": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "209": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "210": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "212": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "213": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "214": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "215": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "216": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "217": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "218": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "219": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "220": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "223": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "224": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "225": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "228": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "229": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "231": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "234": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "239": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "240": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "248": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "251": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "252": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "253": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "254": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "256": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "260": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "262": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "267": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "269": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "270": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "272": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "274": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "276": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "279": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "281": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "283": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "301": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "302": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "303": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "304": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "305": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "307": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "308": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "309": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "310": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "312": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "313": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "314": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "315": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "316": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "317": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "318": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "319": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "320": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "321": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "323": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "325": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "326": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "327": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "330": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "331": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "332": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "334": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "336": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "337": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "339": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "340": {
+    "timezone": "America/St_Thomas",
+    "label": "Atlantic Time (US Virgin Islands)"
+  },
+  "341": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "346": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "347": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "351": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "352": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "360": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "361": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "364": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "380": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "385": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "386": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "401": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "402": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "404": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "405": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "406": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "407": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "408": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "409": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "410": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "412": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "413": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "414": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "415": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "417": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "419": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "423": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "424": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "425": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "430": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "432": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "434": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "435": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "440": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "442": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "443": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "447": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "448": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "458": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "463": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "464": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "469": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "470": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "475": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "478": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "479": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "480": {
+    "timezone": "America/Phoenix",
+    "label": "Mountain Time (no DST)"
+  },
+  "484": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "501": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "502": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "503": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "504": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "505": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "507": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "508": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "509": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "510": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "512": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "513": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "515": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "516": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "517": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "518": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "520": {
+    "timezone": "America/Phoenix",
+    "label": "Mountain Time (no DST)"
+  },
+  "530": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "531": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "534": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "539": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "540": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "541": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "551": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "557": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "559": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "561": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "562": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "563": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "564": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "567": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "570": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "571": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "573": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "574": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "575": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "580": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "585": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "586": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "601": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "602": {
+    "timezone": "America/Phoenix",
+    "label": "Mountain Time (no DST)"
+  },
+  "603": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "605": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "606": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "607": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "608": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "609": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "610": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "612": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "614": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "615": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "616": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "617": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "618": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "619": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "620": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "623": {
+    "timezone": "America/Phoenix",
+    "label": "Mountain Time (no DST)"
+  },
+  "626": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "628": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "629": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "630": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "631": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "636": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "641": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "646": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "650": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "651": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "657": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "659": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "660": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "661": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "662": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "667": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "669": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "670": {
+    "timezone": "America/Saipan",
+    "label": "Chamorro Time (CNMI)"
+  },
+  "671": {
+    "timezone": "Pacific/Guam",
+    "label": "Chamorro Time (Guam)"
+  },
+  "678": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "680": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "681": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "682": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "689": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "701": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "702": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "703": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "704": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "706": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "707": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "708": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "712": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "713": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "714": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "715": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "716": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "717": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "718": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "719": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "720": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "724": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "725": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "726": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "727": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "731": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "732": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "734": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "737": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "740": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "743": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "747": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "752": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "754": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "757": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "760": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "762": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "763": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "764": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "765": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "769": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "770": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "772": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "773": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "774": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "775": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "779": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "781": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "785": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "786": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "787": {
+    "timezone": "America/Puerto_Rico",
+    "label": "Atlantic Time (Puerto Rico)"
+  },
+  "801": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "802": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "803": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "804": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "805": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "806": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "808": {
+    "timezone": "Pacific/Honolulu",
+    "label": "Hawaii Time"
+  },
+  "810": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "812": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "813": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "814": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "815": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "816": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "817": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "818": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "820": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "826": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "828": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "830": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "831": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "832": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "835": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "838": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "839": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "840": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "843": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "845": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "847": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "848": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "850": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "854": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "856": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "857": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "858": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "859": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "860": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "861": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "862": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "863": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "864": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "865": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "870": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "872": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "878": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "901": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "903": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "904": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "906": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "907": {
+    "timezone": "America/Anchorage",
+    "label": "Alaska Time"
+  },
+  "908": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "909": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "910": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "912": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "913": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "914": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "915": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "916": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "917": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "918": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "919": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "920": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "925": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "928": {
+    "timezone": "America/Phoenix",
+    "label": "Mountain Time (no DST)"
+  },
+  "929": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "930": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "931": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "934": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "936": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "937": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "938": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "939": {
+    "timezone": "America/Puerto_Rico",
+    "label": "Atlantic Time (Puerto Rico)"
+  },
+  "940": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "941": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "943": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "945": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "947": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "949": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "951": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "952": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "954": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "956": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "959": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "970": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "971": {
+    "timezone": "America/Los_Angeles",
+    "label": "Pacific Time"
+  },
+  "972": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "973": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "975": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "978": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "979": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "980": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "984": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  },
+  "985": {
+    "timezone": "America/Chicago",
+    "label": "Central Time"
+  },
+  "986": {
+    "timezone": "America/Denver",
+    "label": "Mountain Time"
+  },
+  "989": {
+    "timezone": "America/New_York",
+    "label": "Eastern Time"
+  }
+}
